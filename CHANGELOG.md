@@ -9,10 +9,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.13.0] - 2026-12-16
+
+### Changed
+
+- Requires WordPress 6.8 or higher, as Pronamic Pay and the Ninja Forms integration now do.
+- Without a currency setting, the currency now falls back to `USD`, the Ninja Forms default.
+
+### Fixed
+
+- The "Payment Methods" field now falls back to the payment methods of the default gateway configuration if the form has no "Collect Payment" action (yet), instead of having no options ([#3](https://github.com/pronamic/pronamic-pay-with-mollie-for-ninja-forms/issues/3)).
+- The options of the issuer field are now registered as a filter, because Ninja Forms applies `ninja_forms_render_options_{$type}` as a filter.
+
 ### Composer
 
-- Changed `wp-pay-extensions/ninjaforms` from `v3.3.5` to `v3.3.6`. The "Payment Methods" field now falls back to the payment methods of the default gateway configuration if the form has no "Collect Payment" action (yet), instead of having no options ([#3](https://github.com/pronamic/pronamic-pay-with-mollie-for-ninja-forms/issues/3)).
+- Changed `wp-pay-extensions/ninjaforms` from `v3.3.5` to `v3.4.0`. Fixed the "Payment Methods" field without a "Collect Payment" action, changed the currency fallback to `USD` and raised the minimum required WordPress version to 6.8.
 	Release notes: https://github.com/pronamic/wp-pronamic-pay-ninjaforms/releases/tag/v3.3.6
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-ninjaforms/releases/tag/v3.4.0
+- Changed `wp-pay/core` from `v4.35.0` to `v4.37.0`. `Plugin::start_payment()` now catches `Throwable`, fixed duplicate HTML `id` attributes in the gateway test meta box and added the `pronamic_pay_subscription_mandate_payment_methods` filter.
+	Release notes: https://github.com/pronamic/wp-pay-core/releases/tag/v4.36.0
+	Release notes: https://github.com/pronamic/wp-pay-core/releases/tag/v4.37.0
+
+Full set of changes: [`1.12.0...1.13.0`][1.13.0]
+
+[1.13.0]: https://github.com/pronamic/pronamic-pay-with-mollie-for-ninja-forms/compare/v1.12.0...v1.13.0
 
 ## [1.12.0] - 2026-11-04
 
