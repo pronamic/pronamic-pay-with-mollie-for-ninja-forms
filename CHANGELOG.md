@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Composer
+
+- Changed `wp-pay-extensions/ninjaforms` from `v3.3.5` to `v3.3.6`. The "Payment Methods" field now falls back to the payment methods of the default gateway configuration if the form has no "Collect Payment" action (yet), instead of having no options ([#3](https://github.com/pronamic/pronamic-pay-with-mollie-for-ninja-forms/issues/3)).
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-ninjaforms/releases/tag/v3.3.6
+
 ## [1.12.0] - 2026-11-04
 
 ### Composer
