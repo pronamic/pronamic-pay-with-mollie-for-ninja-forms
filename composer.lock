@@ -1032,16 +1032,16 @@
         },
         {
             "name": "wp-pay-extensions/ninjaforms",
-            "version": "v3.3.5",
+            "version": "v3.3.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pronamic/wp-pronamic-pay-ninjaforms.git",
-                "reference": "6aff3d1016c52e9a18dc6d8745d7aef6d7ba2c7d"
+                "reference": "c2e85e26c8b3e198c9c63d25d47b327d3a948c65"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-ninjaforms/zipball/6aff3d1016c52e9a18dc6d8745d7aef6d7ba2c7d",
-                "reference": "6aff3d1016c52e9a18dc6d8745d7aef6d7ba2c7d",
+                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-ninjaforms/zipball/c2e85e26c8b3e198c9c63d25d47b327d3a948c65",
+                "reference": "c2e85e26c8b3e198c9c63d25d47b327d3a948c65",
                 "shasum": ""
             },
             "require": {
@@ -1101,8 +1101,8 @@
                 "issues": "https://github.com/wp-pay-extensions/ninjaforms/issues",
                 "source": "https://github.com/wp-pay-extensions/ninjaforms"
             },
-            "time": "2026-07-31T18:00:51+00:00",
-            "published-time": "2026-07-31T18:01:16+00:00"
+            "time": "2026-12-16T12:53:43+00:00",
+            "published-time": "2026-12-16T12:53:48+00:00"
         },
         {
             "name": "wp-pay-gateways/mollie",
