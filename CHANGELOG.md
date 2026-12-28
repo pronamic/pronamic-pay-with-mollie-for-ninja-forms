@@ -9,9 +9,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.13.2] - 2026-12-28
+
 ### Fixed
 
-- Fixed translations being loaded before `init` by the Mollie manual URL ([pronamic/wp-pay-core#201](https://github.com/pronamic/wp-pay-core/issues/201)).
+- Fixed translations being loaded before `init` by the Mollie manual URL and the Ninja Forms payment gateway ([pronamic/wp-pay-core#201](https://github.com/pronamic/wp-pay-core/issues/201)).
+- Fixed payments being aborted when linking the Mollie customer to a WordPress user fails, the failure is now added as a payment note.
+
+### Composer
+
+- Changed `wp-pay-extensions/ninjaforms` from `v3.4.0` to `v3.4.1`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-ninjaforms/releases/tag/v3.4.1
+- Changed `wp-pay-gateways/mollie` from `v4.22.0` to `v4.22.1`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-mollie/releases/tag/v4.22.1
+
+Full set of changes: [`1.13.1...1.13.2`][1.13.2]
+
+[1.13.2]: https://github.com/pronamic/pronamic-pay-with-mollie-for-ninja-forms/compare/v1.13.1...v1.13.2
 
 ## [1.13.1] - 2026-12-23
 

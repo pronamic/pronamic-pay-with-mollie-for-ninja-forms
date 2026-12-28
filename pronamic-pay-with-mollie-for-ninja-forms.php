@@ -4,7 +4,7 @@
  * Plugin URI: https://www.pronamic.eu/plugins/pronamic-pay-with-mollie-for-ninja-forms/
  * Description: Pronamic Pay plugin with Mollie for Ninja Forms integration.
  *
- * Version: 1.13.1
+ * Version: 1.13.2
  * Requires at least: 6.8
  * Requires PHP: 8.3
  *
